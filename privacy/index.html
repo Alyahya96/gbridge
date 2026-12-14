@@ -30,7 +30,7 @@ hr{border:0;border-top:1px solid var(--line);margin:3rem 0}
 
 <section id="en" lang="en">
 <h1>Gbridge privacy policy</h1>
-<p class="meta">Last updated: 29 November 2026 · App package <code>tech.mydevtools.gbridge</code> · Publisher: MyDev Tools (Ibrahim Alyahya)</p>
+<p class="meta">Last updated: 14 December 2026 · App package <code>tech.mydevtools.gbridge</code> · Publisher: MyDev Tools (Ibrahim Alyahya)</p>
 <p class="switch"><a href="#ar" lang="ar" dir="rtl">العربية</a></p>
 
 <p>Gbridge is an offline setup and diagnostics companion for Huawei phones and tablets. This policy describes exactly what the app does with information.</p>
@@ -39,7 +39,7 @@ hr{border:0;border-top:1px solid var(--line);margin:3rem 0}
 <p>Nothing. Gbridge does not collect, store on any server, share or sell any personal data. The app has no internet permission, so it cannot connect to the internet itself. It contains no analytics, advertising or other third-party code.</p>
 
 <h2>Information passed to other apps on your device</h2>
-<p>Only when you use a feature. A place you search goes to your maps app, and a package name goes to the store, share target or work profile you pick.</p>
+<p>Only when you use a feature. A place you search goes to your maps app, and a package name goes to the store, share target or work profile you pick. When you tap Copy from Personal, the locations of that app’s installed files on this device go to Gbridge’s copy in your work profile, and nowhere else.</p>
 
 <h2>Data that stays on your device</h2>
 <p>Your Gbridge settings (language, selected route, preferred handlers) and, only if you turn on new-app tracking, the list of launcher apps in that profile and a short report per new app: the number of requested and granted permissions and which service libraries it declares. This data stays in Gbridge’s private storage in the profile where it was created and is excluded from Android backup and device transfer.</p>
@@ -48,10 +48,10 @@ hr{border:0;border-top:1px solid var(--line);margin:3rem 0}
 <p>Gbridge can show the name and type of the accounts Android makes visible to it, which are the ones you pick in Android’s account chooser. They appear on its Providers and sign-in page and go nowhere else. Gbridge never receives passwords or tokens and cannot see accounts kept inside other apps’ containers.</p>
 
 <h2>Permissions</h2>
-<p><code>RECEIVE_BOOT_COMPLETED</code> keeps the optional new-app check scheduled after a restart. <code>POST_NOTIFICATIONS</code> shows its notifications. <code>REQUEST_DELETE_PACKAGES</code> opens Android’s own uninstall confirmation for an app you choose; Android asks you every time.</p>
+<p><code>RECEIVE_BOOT_COMPLETED</code> keeps the optional new-app check scheduled after a restart. <code>POST_NOTIFICATIONS</code> shows its notifications. <code>REQUEST_DELETE_PACKAGES</code> opens Android’s own uninstall confirmation for an app you choose; Android asks you every time. <code>REQUEST_INSTALL_PACKAGES</code> is used only when you tap Copy from Personal in the work profile: Gbridge hands the files of an app already installed in your personal profile to Android’s installer, which asks you to confirm. Gbridge never downloads apps.</p>
 
 <h2>Optional work profile</h2>
-<p>If you create the optional work profile, Gbridge becomes administrator of that profile only, never of the device. When the profile is created it switches HMS Core and AppGallery back on there, because Android switches built-in apps off in a new profile. Everything else happens only when you ask for it: restoring other built-in apps, setting app permissions and default apps, and allowing installs from files in that profile. Removing the work profile in Android settings undoes all of it.</p>
+<p>If you create the optional work profile, Gbridge becomes administrator of that profile only, never of the device. When the profile is created it switches HMS Core and AppGallery back on there, because Android switches built-in apps off in a new profile. Everything else happens only when you ask for it: restoring other built-in apps, setting app permissions and default apps, allowing installs from files in that profile, and installing copies of your personal apps there. A copy starts signed out: no data or sign-in crosses between profiles. Removing the work profile in Android settings undoes all of it.</p>
 
 <h2>How to erase your data</h2>
 <p>Turn new-app tracking off, which erases its list and reports. Uninstall Gbridge, which removes everything. Or remove the work profile, which removes the profile, its apps and Gbridge’s copy in it.</p>
@@ -70,7 +70,7 @@ hr{border:0;border-top:1px solid var(--line);margin:3rem 0}
 
 <section id="ar" lang="ar" dir="rtl">
 <h1>سياسة الخصوصية لتطبيق Gbridge</h1>
-<p class="meta">آخر تحديث: 29 نوفمبر 2026 · حزمة التطبيق <code dir="ltr">tech.mydevtools.gbridge</code> · الناشر: MyDev Tools (إبراهيم اليحيا)</p>
+<p class="meta">آخر تحديث: 14 ديسمبر 2026 · حزمة التطبيق <code dir="ltr">tech.mydevtools.gbridge</code> · الناشر: MyDev Tools (إبراهيم اليحيا)</p>
 <p class="switch"><a href="#en" lang="en" dir="ltr">English</a></p>
 
 <p>تطبيق Gbridge أداة إعداد وفحص تعمل دون اتصال لهواتف هواوي وأجهزتها اللوحية. وتوضّح هذه السياسة ما يفعله التطبيق بالمعلومات بالتحديد.</p>
@@ -79,7 +79,7 @@ hr{border:0;border-top:1px solid var(--line);margin:3rem 0}
 <p>لا شيء. لا يجمع Gbridge أي بيانات شخصية، ولا يخزّنها على أي خادم، ولا يشاركها ولا يبيعها. ولا يملك التطبيق إذن الوصول إلى الإنترنت، لذا لا يستطيع الاتصال بالإنترنت بنفسه. ولا يحتوي على أدوات تحليل أو إعلانات أو أي شيفرة من طرف آخر.</p>
 
 <h2>المعلومات التي تُمرَّر إلى تطبيقات أخرى على جهازك</h2>
-<p>عند استخدامك لميزة ما فقط. فالمكان الذي تبحث عنه يذهب إلى تطبيق الخرائط، واسم الحزمة يذهب إلى المتجر أو التطبيق الذي تشارك معه أو ملف العمل الذي تختاره.</p>
+<p>عند استخدامك لميزة ما فقط. فالمكان الذي تبحث عنه يذهب إلى تطبيق الخرائط، واسم الحزمة يذهب إلى المتجر أو التطبيق الذي تشارك معه أو ملف العمل الذي تختاره. وحين تضغط «انسخه من الملف الشخصي» تذهب مواقع ملفات ذلك التطبيق المثبّتة على هذا الجهاز إلى نسخة Gbridge في ملف العمل، ولا تذهب إلى أي مكان آخر.</p>
 
 <h2>البيانات التي تبقى على جهازك</h2>
 <p>إعدادات Gbridge (اللغة والمسار المحدد والتطبيقات المفضّلة لفتح الروابط)، وكذلك، إن فعّلت تتبّع التطبيقات الجديدة فقط، قائمة التطبيقات التي لها أيقونات في ذلك الملف وتقرير قصير عن كل تطبيق جديد: عدد الأذونات التي يطلبها والممنوح منها ومكتبات الخدمات التي يُعلنها. وتبقى هذه البيانات في مساحة Gbridge الخاصة في الملف الذي أُنشئت فيه، وتُستثنى من النسخ الاحتياطي في أندرويد ومن النقل إلى جهاز آخر.</p>
@@ -88,10 +88,10 @@ hr{border:0;border-top:1px solid var(--line);margin:3rem 0}
 <p>يستطيع Gbridge عرض اسم ونوع الحسابات التي يُظهرها أندرويد له، وهي الحسابات التي تختارها في نافذة اختيار الحساب في أندرويد. وتظهر في صفحة «المزوّدون وتسجيل الدخول» ولا تذهب إلى أي مكان آخر. ولا يتلقى Gbridge كلمات مرور ولا رموز دخول، ولا يرى الحسابات المحفوظة داخل حاويات التطبيقات الأخرى.</p>
 
 <h2>الأذونات</h2>
-<p>الإذن <code dir="ltr">RECEIVE_BOOT_COMPLETED</code> يُبقي فحص التطبيقات الجديدة الاختياري مجدولًا بعد إعادة تشغيل الجهاز. والإذن <code dir="ltr">POST_NOTIFICATIONS</code> يعرض إشعاراته. والإذن <code dir="ltr">REQUEST_DELETE_PACKAGES</code> يفتح نافذة تأكيد إلغاء التثبيت في أندرويد لتطبيق تختاره، ويسألك أندرويد في كل مرة.</p>
+<p>الإذن <code dir="ltr">RECEIVE_BOOT_COMPLETED</code> يُبقي فحص التطبيقات الجديدة الاختياري مجدولًا بعد إعادة تشغيل الجهاز. والإذن <code dir="ltr">POST_NOTIFICATIONS</code> يعرض إشعاراته. والإذن <code dir="ltr">REQUEST_DELETE_PACKAGES</code> يفتح نافذة تأكيد إلغاء التثبيت في أندرويد لتطبيق تختاره، ويسألك أندرويد في كل مرة. والإذن <code dir="ltr">REQUEST_INSTALL_PACKAGES</code> لا يُستخدم إلا حين تضغط «انسخه من الملف الشخصي» في ملف العمل: يسلّم Gbridge ملفات تطبيق مثبّت أصلًا في ملفك الشخصي إلى مثبّت أندرويد، الذي يطلب منك التأكيد. ولا ينزّل Gbridge أي تطبيق.</p>
 
 <h2>ملف العمل الاختياري</h2>
-<p>إن أنشأت ملف العمل الاختياري، يصبح Gbridge مشرفًا على ذلك الملف فقط، لا على الجهاز. وعند إنشاء الملف يعيد تشغيل HMS Core ومتجر AppGallery فيه، لأن أندرويد يوقف التطبيقات المدمجة في الملف الجديد. وكل ما عدا ذلك لا يحدث إلا بطلبك: استعادة التطبيقات المدمجة الأخرى، وضبط أذونات التطبيقات والتطبيقات الافتراضية، والسماح بتثبيت التطبيقات من الملفات في ذلك الملف. وحذف ملف العمل من إعدادات أندرويد يتراجع عن ذلك كله.</p>
+<p>إن أنشأت ملف العمل الاختياري، يصبح Gbridge مشرفًا على ذلك الملف فقط، لا على الجهاز. وعند إنشاء الملف يعيد تشغيل HMS Core ومتجر AppGallery فيه، لأن أندرويد يوقف التطبيقات المدمجة في الملف الجديد. وكل ما عدا ذلك لا يحدث إلا بطلبك: استعادة التطبيقات المدمجة الأخرى، وضبط أذونات التطبيقات والتطبيقات الافتراضية، والسماح بتثبيت التطبيقات من الملفات في ذلك الملف، وتثبيت نسخ من تطبيقاتك الشخصية فيه. وتبدأ النسخة دون تسجيل دخول، فلا تنتقل أي بيانات أو جلسات بين الملفين. وحذف ملف العمل من إعدادات أندرويد يتراجع عن ذلك كله.</p>
 
 <h2>كيف تمحو بياناتك</h2>
 <p>أوقف تتبّع التطبيقات الجديدة، فيُمحى سجلّه وتقاريره. أو ألغِ تثبيت Gbridge، فيُحذف كل شيء. أو احذف ملف العمل، فيُحذف الملف وتطبيقاته ونسخة Gbridge التي فيه.</p>
